@@ -18,3 +18,7 @@ Try running the following commands:
 - Join the [dbt community](https://getdbt.com/community) to learn from other analytics engineers
 - Find [dbt events](https://events.getdbt.com) near you
 - Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+
+### Module 4 corrections
+
+The `correction_exercices_module_4` folder holds the module 4 exercise corrections, written by [Caroline Mestre](https://github.com/Carolinemestre/correction_exercices_module_4). It is a separate dbt project: run dbt from inside that folder.
